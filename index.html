@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hypertension Reversal Blueprint™ | Live Session</title>
+  <meta name="description" content="Discover the clinical framework helping over 800 men and women naturally normalize and reverse high blood pressure." />
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '832401793196009');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=832401793196009&ev=PageView&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#060A09',
+            emeraldDeep: '#0B1D19',
+            emeraldCard: '#0F2621',
+            emeraldAccent: '#10B981',
+            goldChampagne: '#D4AF37',
+            goldLight: '#F3E5AB',
+            ivory: '#F9F8F6',
+            slateMuted: '#9CA3AF'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #060A09;
+      color: #F9F8F6;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #AA8218 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #E5C158 0%, #D4AF37 55%, #B58E22 100%);
+      color: #060A09;
+      box-shadow: 0 10px 30px -8px rgba(212, 175, 55, 0.45);
+      transition: all 0.25s ease;
+    }
+
+    .gold-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 36px -6px rgba(212, 175, 55, 0.65);
+    }
+
+    .emerald-btn {
+      background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+      color: #ffffff;
+      box-shadow: 0 10px 28px -8px rgba(16, 185, 129, 0.4);
+      transition: all 0.25s ease;
+    }
+
+    .emerald-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px -6px rgba(16, 185, 129, 0.6);
+    }
+
+    .glass-panel {
+      background: rgba(15, 38, 33, 0.72);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(212, 175, 55, 0.22);
+    }
+
+    .option-card {
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      cursor: pointer;
+    }
+
+    .option-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(212, 175, 55, 0.65);
+    }
+
+    .option-card.selected {
+      border: 2px solid #D4AF37 !important;
+      background: linear-gradient(180deg, rgba(212, 175, 55, 0.14) 0%, rgba(15, 38, 33, 0.96) 100%);
+      box-shadow: 0 0 38px rgba(212, 175, 55, 0.24);
+    }
+
+    @keyframes redBlink {
+      0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.85), 0 0 10px rgba(239, 68, 68, 0.9);
+      }
+      50% {
+        opacity: 0.25;
+        transform: scale(0.85);
+        box-shadow: 0 0 0 6px rgba(239, 68, 68, 0), 0 0 2px rgba(239, 68, 68, 0.3);
+      }
+    }
+
+    .red-blink-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 9999px;
+      background-color: #EF4444;
+      animation: redBlink 1.15s infinite ease-in-out;
+      flex-shrink: 0;
+    }
+
+    @keyframes drawerReveal {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .drawer-open {
+      display: block !important;
+      animation: drawerReveal 0.35s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-goldChampagne selection:text-obsidian">
+
+  <!-- Sticky Top Status Bar -->
+  <header class="sticky top-0 z-40 border-b border-goldChampagne/20 bg-obsidian/90 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2">
+        <span class="red-blink-dot"></span>
+        <span class="text-xs sm:text-sm font-semibold tracking-wide text-ivory">
+          LIVE SESSION <span class="hidden sm:inline text-goldChampagne">• HYPERTENSION REVERSAL BLUEPRINT™</span>
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-semibold text-red-300 bg-red-950/55 border border-red-500/35 px-2.5 py-1 rounded-full">
+          <span class="red-blink-dot"></span>
+          <span><span id="topTotalSlots">11</span> Slots Left</span>
+        </span>
+        <a href="#enroll-section" class="text-xs font-bold px-3.5 py-1.5 rounded-full gold-btn">
+          Reserve Spot
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Minimal Hero + Immediate Live Session Video -->
+  <section class="relative pt-7 pb-10 sm:pt-10 sm:pb-12 px-4 overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(16,185,129,0.14),transparent_62%)] pointer-events-none"></div>
+
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+      <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold leading-[1.12] tracking-tight text-ivory">
+        How Over 800 Men &amp; Women Normalized Their Blood Pressure <span class="gold-gradient-text italic">Naturally</span>
+      </h1>
+
+      <p class="mt-3 text-sm sm:text-base text-slate-300 max-w-2xl mx-auto">
+        Watch this <strong class="text-ivory">Live Session</strong> by <strong class="text-goldLight">Pharm. Chibuamam Ilechukwu (Pharm. CeeBee)</strong>, then select your preferred enrollment path directly below.
+      </p>
+
+      <!-- Main Live Session Video Container -->
+      <div class="mt-6 rounded-2xl p-1.5 sm:p-2.5 glass-panel shadow-2xl">
+        <div class="flex items-center justify-between px-3 py-2 text-xs text-slate-300 border-b border-white/10">
+          <span class="flex items-center gap-2 font-semibold text-goldLight">
+            <span class="red-blink-dot"></span>
+            LIVE SESSION: THE HYPERTENSION REVERSAL BLUEPRINT™
+          </span>
+          <span class="text-emeraldAccent font-semibold hidden sm:inline">Sound On • Watch Full Session</span>
+        </div>
+
+        <div id="liveSessionVideoWrap" class="relative w-full aspect-video bg-black rounded-xl overflow-hidden mt-1.5">
+          <iframe
+            id="liveSessionVideoFrame"
+            class="w-full h-full"
+            src="https://www.youtube.com/embed/6NndgTnvGr8?rel=0&modestbranding=1"
+            title="Hypertension Reversal Blueprint Live Session"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STREAMLINED 2-OPTION SELECTION & CLICK-TO-REVEAL REGISTRATION PANEL (IMMEDIATELY AFTER VIDEO) -->
+  <section id="enroll-section" class="py-10 sm:py-14 px-4 bg-gradient-to-b from-obsidian via-emeraldDeep/70 to-obsidian border-y border-goldChampagne/20">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-950/50 border border-red-500/35 text-red-200 text-xs font-semibold mb-3">
+          <span class="red-blink-dot"></span>
+          <span>Live Batch Countdown: <strong id="bannerTotalSlots">11</strong> Remaining Slots (Updates Every 10 Mins)</span>
+        </div>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ivory">
+          Select Your Preferred <span class="gold-gradient-text">Enrollment Path</span>
+        </h2>
+        <p class="mt-2 text-sm text-slate-300">
+          Click either option below to unlock your discounted program fee, official bank transfer details, and instant WhatsApp onboarding.
+        </p>
+
+        <!-- Currency Toggle -->
+        <div class="mt-4 inline-flex items-center p-1 rounded-full bg-obsidian border border-white/15">
+          <button type="button" id="btnNGN" onclick="setCurrency('NGN')" class="px-4 py-1.5 rounded-full text-xs font-bold bg-goldChampagne text-obsidian transition">
+            🇳🇬 Nigeria (NGN ₦)
+          </button>
+          <button type="button" id="btnUSD" onclick="setCurrency('USD')" class="px-4 py-1.5 rounded-full text-xs font-bold text-slate-300 hover:text-white transition">
+            🌍 International (USD $)
+          </button>
+        </div>
+      </div>
+
+      <!-- 2 Option Cards -->
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+        <!-- OPTION 1 -->
+        <div id="cardOption1" data-option="1" onclick="selectOption(1)" role="button" tabindex="0" class="option-card rounded-2xl p-6 sm:p-7 glass-panel flex flex-col justify-between relative">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-500/15 text-emeraldAccent border border-emerald-500/30">
+                Option 1 • Self-Paced
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold text-red-300 bg-red-950/60 border border-red-500/35 px-2.5 py-1 rounded-full">
+                <span class="red-blink-dot"></span>
+                <span><span id="opt1Slots">7</span> Slots Left</span>
+              </span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory">
+              Complete Self-Paced Blueprint
+            </h3>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+              Full lifetime access to the Hypertension Reversal Blueprint™ video training, daily nutrition &amp; lifestyle protocol, and BP tracking templates.
+            </p>
+
+            <ul class="mt-5 space-y-2.5 text-sm text-slate-200 border-t border-white/10 pt-4">
+              <li class="flex items-start gap-2.5">
+                <span class="text-emeraldAccent font-bold">✓</span>
+                <span>Complete Step-by-Step Video Modules</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emeraldAccent font-bold">✓</span>
+                <span>Nigerian &amp; African Meal &amp; Lifestyle Guide</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emeraldAccent font-bold">✓</span>
+                <span>Daily Blood Pressure Progress Tracker</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emeraldAccent font-bold">✓</span>
+                <span>Private Support Community Access</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <div class="text-xs text-slate-400 mb-3 flex items-center justify-between">
+              <span>Program Tuition:</span>
+              <span class="text-goldLight font-semibold">Click below to reveal fee</span>
+            </div>
+            <button type="button" id="ctaBtn1" data-option="1" onclick="event.stopPropagation(); selectOption(1)" class="w-full py-3.5 px-5 rounded-xl font-bold text-sm sm:text-base emerald-btn">
+              Select Option 1 &amp; Reveal Registration →
+            </button>
+          </div>
+        </div>
+
+        <!-- OPTION 2 -->
+        <div id="cardOption2" data-option="2" onclick="selectOption(2)" role="button" tabindex="0" class="option-card rounded-2xl p-6 sm:p-7 glass-panel border-goldChampagne/45 flex flex-col justify-between relative">
+          <div class="absolute -top-3 right-6 px-3.5 py-1 rounded-full bg-goldChampagne text-obsidian text-[11px] font-extrabold uppercase tracking-wider shadow-lg">
+            Most Recommended
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-goldChampagne/15 text-goldLight border border-goldChampagne/35">
+                Option 2 • VIP 1-on-1 Coaching
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold text-red-300 bg-red-950/60 border border-red-500/35 px-2.5 py-1 rounded-full">
+                <span class="red-blink-dot"></span>
+                <span><span id="opt2Slots">4</span> Slots Left</span>
+              </span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory">
+              VIP 1-on-1 Guided Reversal
+            </h3>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+              Everything in Option 1 plus direct 1-on-1 clinical case review, personalized lifestyle calibration, and priority WhatsApp follow-up.
+            </p>
+
+            <ul class="mt-5 space-y-2.5 text-sm text-slate-200 border-t border-white/10 pt-4">
+              <li class="flex items-start gap-2.5">
+                <span class="text-goldChampagne font-bold">✓</span>
+                <span><strong>Everything in Option 1</strong> (Full Blueprint Access)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-goldChampagne font-bold">✓</span>
+                <span>Private 1-on-1 Onboarding &amp; Case Assessment</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-goldChampagne font-bold">✓</span>
+                <span>Customized Daily Meal &amp; Routine Plan</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-goldChampagne font-bold">✓</span>
+                <span>Priority Direct Check-Ins Until BP Stabilizes</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <div class="text-xs text-slate-400 mb-3 flex items-center justify-between">
+              <span>Program Tuition:</span>
+              <span class="text-goldLight font-semibold">Click below to reveal fee</span>
+            </div>
+            <button type="button" id="ctaBtn2" data-option="2" onclick="event.stopPropagation(); selectOption(2)" class="w-full py-3.5 px-5 rounded-xl font-bold text-sm sm:text-base gold-btn">
+              Select Option 2 &amp; Reveal Registration →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CLICK-TO-REVEAL REGISTRATION & PAYMENT DRAWER -->
+      <div id="registrationDrawer" style="display: none;" class="mt-8 rounded-2xl p-6 sm:p-8 bg-obsidian border-2 border-goldChampagne shadow-[0_20px_60px_rgba(0,0,0,0.85)]">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-white/10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emeraldAccent">
+              ✓ Step 1 Complete — Package Selected
+            </span>
+            <h3 id="drawerTitle" class="font-serif text-2xl sm:text-3xl font-bold text-ivory mt-1">
+              Complete Self-Paced Blueprint
+            </h3>
+          </div>
+
+          <div class="bg-emeraldCard/90 border border-goldChampagne/40 rounded-xl px-4 py-3 text-left sm:text-right">
+            <div class="text-xs text-slate-400">
+              Regular Fee: <span id="drawerRegularPrice" class="line-through text-red-400 font-semibold">₦85,000</span>
+            </div>
+            <div class="text-2xl sm:text-3xl font-extrabold gold-gradient-text" id="drawerDiscountPrice">
+              ₦47,000
+            </div>
+            <div class="text-[11px] text-emeraldAccent font-semibold">
+              Live Session Discount Unlocked
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Left Column: Official Bank Transfer Details -->
+          <div class="rounded-xl p-5 bg-emeraldDeep/80 border border-goldChampagne/30">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-goldLight">
+                Step 2: Make Official Transfer
+              </span>
+              <span class="text-xs px-2.5 py-0.5 rounded bg-emerald-500/20 text-emeraldAccent font-semibold">
+                Verified Corporate Account
+              </span>
+            </div>
+
+            <div class="space-y-3 text-sm">
+              <div class="p-3 rounded-lg bg-obsidian/80 border border-white/10">
+                <div class="text-xs text-slate-400">Bank Name</div>
+                <div class="font-bold text-ivory text-base">UBA (United Bank for Africa)</div>
+              </div>
+
+              <div class="p-3 rounded-lg bg-obsidian/80 border border-white/10 flex items-center justify-between gap-2">
+                <div>
+                  <div class="text-xs text-slate-400">Account Number</div>
+                  <div id="accountNumberText" class="font-mono font-extrabold text-goldChampagne text-xl tracking-wider">
+                    1024263871
+                  </div>
+                </div>
+                <button type="button" id="copyAcctBtn" onclick="copyAccountNumber()" class="px-3.5 py-2 rounded-lg bg-goldChampagne/20 hover:bg-goldChampagne/30 border border-goldChampagne/50 text-goldLight text-xs font-bold transition">
+                  Copy Number
+                </button>
+              </div>
+
+              <div class="p-3 rounded-lg bg-obsidian/80 border border-white/10">
+                <div class="text-xs text-slate-400">Account Name</div>
+                <div class="font-bold text-ivory">Hypertension and Wellness Services Limited</div>
+              </div>
+
+              <div class="p-3 rounded-lg bg-emerald-950/60 border border-emerald-500/30 flex items-center justify-between">
+                <span class="text-xs text-slate-300">Exact Amount to Transfer:</span>
+                <span id="transferAmountHighlight" class="font-extrabold text-emeraldAccent text-lg">₦47,000</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Instant WhatsApp Confirmation -->
+          <div class="rounded-xl p-5 bg-emeraldDeep/80 border border-emeraldAccent/35 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emeraldAccent">
+                Step 3: Instant WhatsApp Onboarding
+              </span>
+              <h4 class="font-bold text-lg text-ivory mt-1">
+                Send Your Payment Confirmation
+              </h4>
+              <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+                Enter your details below and click the green button to send your payment receipt directly to <strong class="text-goldLight">Nehemiah Joseph (08081418051)</strong> on WhatsApp for immediate access activation.
+              </p>
+
+              <div class="mt-4 space-y-3">
+                <div>
+                  <label for="buyerName" class="block text-xs font-semibold text-slate-300 mb-1">Your Full Name</label>
+                  <input id="buyerName" type="text" placeholder="e.g. Mr. Adewale Ogunleye" class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-white/15 text-sm text-ivory placeholder-slate-500 focus:outline-none focus:border-goldChampagne" />
+                </div>
+
+                <div>
+                  <label for="buyerPhone" class="block text-xs font-semibold text-slate-300 mb-1">Your WhatsApp Phone Number</label>
+                  <input id="buyerPhone" type="tel" placeholder="e.g. 0803 000 0000" class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-white/15 text-sm text-ivory placeholder-slate-500 focus:outline-none focus:border-goldChampagne" />
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-5">
+              <button type="button" onclick="confirmOnWhatsApp()" class="w-full py-3.5 px-5 rounded-xl font-extrabold text-sm sm:text-base emerald-btn flex items-center justify-center gap-2">
+                <span>Confirm Payment on WhatsApp (08081418051) →</span>
+              </button>
+              <p class="text-[11px] text-center text-slate-400 mt-2">
+                Your selected slot is held while you complete your transfer.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER INTRODUCTION SECTION (EXACT SCREENSHOT COPY & PORTRAIT) -->
+  <section class="py-14 sm:py-20 px-4 bg-obsidian">
+    <div class="max-w-4xl mx-auto">
+      <div class="rounded-3xl p-6 sm:p-10 glass-panel">
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-center text-ivory leading-tight">
+          So, who am I to tell you what to do?<br />
+          <span class="gold-gradient-text">And why should you listen to me?</span>
+        </h2>
+
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-5">
+            <div class="rounded-2xl overflow-hidden border-2 border-goldChampagne/50 shadow-2xl bg-emeraldDeep">
+              <img
+                src="https://i.postimg.cc/zDbJ7mFG/Pharm-Chibuamam-Ilechukwu-550x550.jpg"
+                alt="Pharm Chibuamam Ilechukwu - Founder of Hypertension Africa"
+                class="w-full h-auto object-cover aspect-square"
+              />
+            </div>
+          </div>
+
+          <div class="md:col-span-7 space-y-4 text-base sm:text-lg text-slate-200 leading-relaxed">
+            <p>
+              My name is <strong class="text-goldLight font-bold">Pharm Chibuamam Ilechukwu</strong>, I am the Founder of <strong class="text-ivory font-bold">Hypertension Africa</strong> with over a decade of Clinical Experience.
+            </p>
+            <p>
+              I have helped over <strong class="underline decoration-goldChampagne decoration-2 underline-offset-4 text-ivory">800 men and women reverse</strong> and normalize their Blood Pressure <strong class="text-emeraldAccent">without swallowing drugs, supplements, and herbal teas.</strong>
+            </p>
+            <div class="pt-2 flex flex-wrap gap-3 text-xs font-semibold">
+              <span class="px-3 py-1.5 rounded-full bg-emerald-500/15 text-emeraldAccent border border-emerald-500/30">
+                10+ Years Clinical Experience
+              </span>
+              <span class="px-3 py-1.5 rounded-full bg-goldChampagne/15 text-goldLight border border-goldChampagne/30">
+                800+ Verified Client Transformations
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 REAL VIDEO TESTIMONIES -->
+  <section class="py-14 sm:py-20 px-4 bg-gradient-to-b from-obsidian via-emeraldDeep/45 to-obsidian border-t border-white/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-goldChampagne">Verified Client Results</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory mt-2">
+          Real People. <span class="gold-gradient-text">Real Blood Pressure Drops.</span>
+        </h2>
+        <p class="mt-2 text-sm text-slate-300">
+          Watch ordinary men and women share how their readings normalized after applying the Hypertension Reversal Blueprint™.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="rounded-2xl p-3 glass-panel">
+          <div class="aspect-video rounded-xl overflow-hidden bg-black">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/KcxpbSloqUc?rel=0" title="Client Testimony 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="mt-3 px-1 text-xs font-semibold text-goldLight">Client Testimony #1 • Normal Readings Restored</p>
+        </div>
+
+        <div class="rounded-2xl p-3 glass-panel">
+          <div class="aspect-video rounded-xl overflow-hidden bg-black">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/MJbZI2-4sG0?rel=0" title="Client Testimony 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="mt-3 px-1 text-xs font-semibold text-goldLight">Client Testimony #2 • Steady BP Without Side Effects</p>
+        </div>
+
+        <div class="rounded-2xl p-3 glass-panel">
+          <div class="aspect-video rounded-xl overflow-hidden bg-black">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/v7OTIWbkT48?rel=0" title="Client Testimony 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="mt-3 px-1 text-xs font-semibold text-goldLight">Client Testimony #3 • Years of High Readings Reversed</p>
+        </div>
+
+        <div class="rounded-2xl p-3 glass-panel">
+          <div class="aspect-video rounded-xl overflow-hidden bg-black">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/lr33PEY1X4E?rel=0" title="Client Testimony 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="mt-3 px-1 text-xs font-semibold text-goldLight">Client Testimony #4 • Renewed Energy &amp; Peace of Mind</p>
+        </div>
+
+        <div class="rounded-2xl p-3 glass-panel">
+          <div class="aspect-video rounded-xl overflow-hidden bg-black">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/nutVryRGQX0?rel=0" title="Client Testimony 5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="mt-3 px-1 text-xs font-semibold text-goldLight">Client Testimony #5 • Doctor Impressed by Progress</p>
+        </div>
+
+        <div class="rounded-2xl p-3 glass-panel">
+          <div class="aspect-video rounded-xl overflow-hidden bg-black">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/rOuywPZNosc?rel=0" title="Client Testimony 6" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="mt-3 px-1 text-xs font-semibold text-goldLight">Client Testimony #6 • Practical Nigerian Diet Reset</p>
+        </div>
+
+        <div class="rounded-2xl p-3 glass-panel sm:col-span-2 lg:col-span-1 lg:col-start-2">
+          <div class="aspect-video rounded-xl overflow-hidden bg-black">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/WHjo0ZHY63w?rel=0" title="Client Testimony 7" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="mt-3 px-1 text-xs font-semibold text-goldLight">Client Testimony #7 • Complete Lifestyle Transformation</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFICIAL PROGRAM PARTNER / PROMOTER SPOTLIGHT -->
+  <section class="py-12 px-4 bg-obsidian border-t border-white/10">
+    <div class="max-w-3xl mx-auto rounded-2xl p-6 sm:p-8 glass-panel flex flex-col sm:flex-row items-center gap-6">
+      <img
+        src="https://i.postimg.cc/WprBts76/1792855434608.jpg"
+        alt="Nehemiah Joseph - Official Program Partner"
+        class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover border-2 border-goldChampagne shadow-lg flex-shrink-0"
+      />
+      <div class="text-center sm:text-left">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-emeraldAccent">
+          Official Enrollment &amp; Onboarding Desk
+        </span>
+        <h3 class="font-serif text-2xl font-bold text-ivory mt-0.5">
+          Nehemiah Joseph
+        </h3>
+        <p class="text-xs sm:text-sm text-slate-300 mt-1.5 leading-relaxed">
+          Authorized Program Partner for the Hypertension Reversal Blueprint™. Need assistance confirming your transfer or choosing between Option 1 and Option 2? Reach out directly on WhatsApp at <strong class="text-goldLight">08081418051</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREQUENTLY ASKED QUESTIONS -->
+  <section class="py-14 px-4 bg-emeraldDeep/35 border-t border-white/10">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-center text-ivory mb-8">
+        Frequently Asked <span class="gold-gradient-text">Questions</span>
+      </h2>
+
+      <div class="space-y-4">
+        <details class="rounded-xl p-5 glass-panel group" open>
+          <summary class="font-bold text-ivory cursor-pointer flex items-center justify-between">
+            <span>Does this require buying expensive supplements or herbal mixtures?</span>
+            <span class="text-goldChampagne font-bold">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+            No. The Hypertension Reversal Blueprint™ is 100% drug-free, supplement-free, and herb-free. Everything relies on targeted everyday nutrition, metabolic reset principles, and structured lifestyle habits.
+          </p>
+        </details>
+
+        <details class="rounded-xl p-5 glass-panel">
+          <summary class="font-bold text-ivory cursor-pointer flex items-center justify-between">
+            <span>How soon do I get access after completing my transfer?</span>
+            <span class="text-goldChampagne font-bold">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+            Immediately after sending your payment confirmation on WhatsApp to <strong>08081418051</strong>, your access link and onboarding instructions are activated right away.
+          </p>
+        </details>
+
+        <details class="rounded-xl p-5 glass-panel">
+          <summary class="font-bold text-ivory cursor-pointer flex items-center justify-between">
+            <span>What is the difference between Option 1 and Option 2?</span>
+            <span class="text-goldChampagne font-bold">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+            Option 1 gives you complete self-paced access to the full training modules, meal guides, and community support. Option 2 includes everything in Option 1 plus private 1-on-1 clinical case review, personalized calibration, and priority check-ins.
+          </p>
+        </details>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="#enroll-section" class="inline-block py-3.5 px-8 rounded-xl font-bold text-sm sm:text-base gold-btn">
+          Choose Your Option &amp; Reserve Your Slot ↑
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLEAN FOOTER -->
+  <footer class="py-8 px-4 bg-obsidian border-t border-white/10 text-center text-xs text-slate-400">
+    <p>© 2026 Hypertension Reversal Blueprint™ • Hypertension Africa • Promoted by Nehemiah Joseph (08081418051)</p>
+  </footer>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    (function () {
+      const CONFIG = {
+        liveSessionVideoUrl: 'https://www.youtube.com/embed/6NndgTnvGr8?rel=0&modestbranding=1',
+        testimonyVideoUrls: [
+          'https://www.youtube.com/embed/KcxpbSloqUc?rel=0',
+          'https://www.youtube.com/embed/MJbZI2-4sG0?rel=0',
+          'https://www.youtube.com/embed/v7OTIWbkT48?rel=0',
+          'https://www.youtube.com/embed/lr33PEY1X4E?rel=0',
+          'https://www.youtube.com/embed/nutVryRGQX0?rel=0',
+          'https://www.youtube.com/embed/rOuywPZNosc?rel=0',
+          'https://www.youtube.com/embed/WHjo0ZHY63w?rel=0'
+        ],
+        whatsappNumber: '2348081418051',
+        whatsappDisplay: '08081418051',
+        bankName: 'UBA (United Bank for Africa)',
+        accountNumber: '1024263871',
+        accountName: 'Hypertension and Wellness Services Limited',
+        pricing: {
+          NGN: {
+            1: { discount: '₦47,000', regular: '₦85,000' },
+            2: { discount: '₦75,000', regular: '₦135,000' }
+          },
+          USD: {
+            1: { discount: '$37', regular: '$65' },
+            2: { discount: '$56', regular: '$105' }
+          }
+        },
+        optionTitles: {
+          1: 'Option 1: Complete Self-Paced Blueprint',
+          2: 'Option 2: VIP 1-on-1 Guided Reversal'
+        }
+      };
+
+      let currentCurrency = 'NGN';
+      let selectedOption = null;
+
+      function safeGetStorage(key) {
+        try {
+          return window.localStorage.getItem(key);
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function safeSetStorage(key, val) {
+        try {
+          window.localStorage.setItem(key, val);
+        } catch (e) {}
+      }
+
+      function initSlowSlotCountdown() {
+        const TEN_MINUTES_MS = 10 * 60 * 1000;
+        const now = Date.now();
+        let startTime = parseInt(safeGetStorage('hrb_batch_start_ts'), 10);
+
+        if (!startTime || isNaN(startTime)) {
+          startTime = now;
+          safeSetStorage('hrb_batch_start_ts', String(startTime));
+        }
+
+        function updateSlotsDisplay() {
+          const elapsedIntervals = Math.floor((Date.now() - startTime) / TEN_MINUTES_MS);
+          const opt1Remaining = Math.max(3, 7 - Math.floor((elapsedIntervals + 1) / 2));
+          const opt2Remaining = Math.max(2, 4 - Math.floor(elapsedIntervals / 2));
+          const totalRemaining = opt1Remaining + opt2Remaining;
+
+          const elOpt1 = document.getElementById('opt1Slots');
+          const elOpt2 = document.getElementById('opt2Slots');
+          const elTop = document.getElementById('topTotalSlots');
+          const elBanner = document.getElementById('bannerTotalSlots');
+
+          if (elOpt1) elOpt1.textContent = String(opt1Remaining);
+          if (elOpt2) elOpt2.textContent = String(opt2Remaining);
+          if (elTop) elTop.textContent = String(totalRemaining);
+          if (elBanner) elBanner.textContent = String(totalRemaining);
+        }
+
+        updateSlotsDisplay();
+        setInterval(updateSlotsDisplay, 30000);
+      }
+
+      function updateDrawerContent(optionNum) {
+        const num = Number(optionNum) === 2 ? 2 : 1;
+        const priceObj = CONFIG.pricing[currentCurrency][num];
+        const titleEl = document.getElementById('drawerTitle');
+        const regEl = document.getElementById('drawerRegularPrice');
+        const discEl = document.getElementById('drawerDiscountPrice');
+        const transferEl = document.getElementById('transferAmountHighlight');
+        const acctEl = document.getElementById('accountNumberText');
+
+        if (titleEl) titleEl.textContent = CONFIG.optionTitles[num];
+        if (regEl) regEl.textContent = priceObj.regular;
+        if (discEl) discEl.textContent = priceObj.discount;
+        if (transferEl) transferEl.textContent = priceObj.discount;
+        if (acctEl) acctEl.textContent = CONFIG.accountNumber;
+      }
+
+      window.setCurrency = function (currency) {
+        currentCurrency = currency === 'USD' ? 'USD' : 'NGN';
+        const btnNGN = document.getElementById('btnNGN');
+        const btnUSD = document.getElementById('btnUSD');
+
+        if (btnNGN && btnUSD) {
+          if (currentCurrency === 'NGN') {
+            btnNGN.className = 'px-4 py-1.5 rounded-full text-xs font-bold bg-goldChampagne text-obsidian transition';
+            btnUSD.className = 'px-4 py-1.5 rounded-full text-xs font-bold text-slate-300 hover:text-white transition';
+          } else {
+            btnUSD.className = 'px-4 py-1.5 rounded-full text-xs font-bold bg-goldChampagne text-obsidian transition';
+            btnNGN.className = 'px-4 py-1.5 rounded-full text-xs font-bold text-slate-300 hover:text-white transition';
+          }
+        }
+
+        if (selectedOption) {
+          updateDrawerContent(selectedOption);
+        }
+      };
+
+      window.selectOption = function (optionNum) {
+        const num = Number(optionNum) === 2 ? 2 : 1;
+        selectedOption = num;
+
+        const card1 = document.getElementById('cardOption1');
+        const card2 = document.getElementById('cardOption2');
+        const drawer = document.getElementById('registrationDrawer');
+
+        if (card1) card1.classList.toggle('selected', num === 1);
+        if (card2) card2.classList.toggle('selected', num === 2);
+
+        updateDrawerContent(num);
+
+        if (drawer) {
+          drawer.removeAttribute('hidden');
+          drawer.style.setProperty('display', 'block', 'important');
+          drawer.style.opacity = '1';
+          drawer.classList.add('drawer-open');
+          try {
+            drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          } catch (e) {}
+        }
+
+        if (typeof window.fbq === 'function') {
+          try {
+            window.fbq('track', 'InitiateCheckout', {
+              content_name: CONFIG.optionTitles[num],
+              currency: currentCurrency,
+              value: num === 1 ? (currentCurrency === 'NGN' ? 47000 : 37) : (currentCurrency === 'NGN' ? 75000 : 56)
+            });
+          } catch (e) {}
+        }
+      };
+
+      window.copyAccountNumber = function () {
+        const acct = CONFIG.accountNumber;
+        const btn = document.getElementById('copyAcctBtn');
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(acct).then(() => {
+            if (btn) {
+              btn.textContent = '✓ Copied!';
+              setTimeout(() => { btn.textContent = 'Copy Number'; }, 2200);
+            }
+          }).catch(() => fallbackCopy(acct, btn));
+        } else {
+          fallbackCopy(acct, btn);
+        }
+      };
+
+      function fallbackCopy(text, btn) {
+        try {
+          const temp = document.createElement('input');
+          temp.value = text;
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          document.body.removeChild(temp);
+        } catch (e) {}
+        if (btn) {
+          btn.textContent = '✓ Copied!';
+          setTimeout(() => { btn.textContent = 'Copy Number'; }, 2200);
+        }
+      }
+
+      window.confirmOnWhatsApp = function () {
+        const opt = selectedOption || 1;
+        const nameInput = document.getElementById('buyerName');
+        const phoneInput = document.getElementById('buyerPhone');
+        const fullName = nameInput && nameInput.value.trim() ? nameInput.value.trim() : 'New Enrollee';
+        const userPhone = phoneInput && phoneInput.value.trim() ? phoneInput.value.trim() : 'Not provided';
+        const priceObj = CONFIG.pricing[currentCurrency][opt];
+
+        if (typeof window.fbq === 'function') {
+          try {
+            window.fbq('track', 'Purchase', {
+              content_name: CONFIG.optionTitles[opt],
+              currency: currentCurrency,
+              value: opt === 1 ? (currentCurrency === 'NGN' ? 47000 : 37) : (currentCurrency === 'NGN' ? 75000 : 56)
+            });
+          } catch (e) {}
+        }
+
+        const message =
+          `Hello Nehemiah Joseph, I have just made my payment for the *Hypertension Reversal Blueprint™*.\n\n` +
+          `• *Selected Package:* ${CONFIG.optionTitles[opt]}\n` +
+          `• *Amount Paid:* ${priceObj.discount}\n` +
+          `• *Full Name:* ${fullName}\n` +
+          `• *WhatsApp Number:* ${userPhone}\n` +
+          `• *Bank:* UBA (${CONFIG.accountNumber})\n\n` +
+          `Please confirm my payment and activate my onboarding access.`;
+
+        const waUrl = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+        window.open(waUrl, '_blank');
+      };
+
+      function bindEvents() {
+        initSlowSlotCountdown();
+
+        const c1 = document.getElementById('cardOption1');
+        const c2 = document.getElementById('cardOption2');
+        const b1 = document.getElementById('ctaBtn1');
+        const b2 = document.getElementById('ctaBtn2');
+
+        if (c1) c1.addEventListener('click', function () { window.selectOption(1); });
+        if (c2) c2.addEventListener('click', function () { window.selectOption(2); });
+        if (b1) b1.addEventListener('click', function (ev) { ev.stopPropagation(); window.selectOption(1); });
+        if (b2) b2.addEventListener('click', function (ev) { ev.stopPropagation(); window.selectOption(2); });
+
+        document.addEventListener('click', function (ev) {
+          const target = ev.target && ev.target.closest ? ev.target.closest('[data-option]') : null;
+          if (target) {
+            const optVal = Number(target.getAttribute('data-option'));
+            if (optVal === 1 || optVal === 2) {
+              window.selectOption(optVal);
+            }
+          }
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', bindEvents);
+      } else {
+        bindEvents();
+      }
+    })();
+  </script>
+</body>
+</html>
